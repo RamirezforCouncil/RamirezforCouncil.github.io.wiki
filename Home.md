@@ -5,11 +5,11 @@ This is a website to help get [Lucas Ramirez elected to Mountain View City Counc
 We welcome input from everyone! You can fork, clone and submit a pull request to improve this website. Let us know your issues (whether they are website issues or issues about the city) in the [issues tab](https://github.com/RamirezforCouncil/RamirezforCouncil.github.io/issues) of this repo.
 
 # About Lucas
-Lucas Ramirez a lifelong resident of Mountain View. He graduated from Santa Clara University with a B.A. in Music, and currently work as a Digital Product Manager with a small company based in downtown Los Altos.
+Lucas Ramirez a lifelong resident of Mountain View. He graduated from Santa Clara University with a B.A. in Music, and currently works as a Digital Product Manager with a small company based in downtown Los Altos.
  
 Lucas is the chair of the Mountain View Human Relations Commission, which makes recommendations to the city council on the allocation of certain grants that the city receives from the federal government.
  
-He also serve on the Santa Clara Valley Transportation Authority 2000 Measure A Citizens Watchdog Committee and Citizens Advisory Committee, where he had the opportunity to influence regional transportation policy, including the sales tax measure that will appear on the November ballot.
+He also serves on the Santa Clara Valley Transportation Authority 2000 Measure A Citizens Watchdog Committee and Citizens Advisory Committee, where he had the opportunity to influence regional transportation policy, including the sales tax measure that will appear on the November ballot.
  
 Lucas is active in the Mountain View Historical Association, the Mountain View Coalition for Sustainable Planning, Carbon Free Mountain View, and many other community groups.
  
