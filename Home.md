@@ -15,14 +15,14 @@ Lucas is active in the Mountain View Historical Association, the Mountain View C
  
 As a longtime Mountain View City Council observer on behalf of the League of Women Voters, he has a very strong understanding of the issues facing the city.
 
-# About the Issues
+# About the issues
 Lucas is running to help address two intractable problems: the crisis in housing affordability and severe traffic congestion. Skyrocketing housing costs are displacing teachers and families, threatening the health of our community. Residents and commuters alike spend countless hours stuck in gridlock.
  
 Land use and transportation policy must be integrated. New development must adhere to “smart growth” principles to encourage the use of transit and alternative modes of transportation. Lucas supports addressing the jobs/housing imbalance by adding housing in the designated Change Areas in our General Plan, especially North Bayshore and East Whisman.
  
 Lucas will also work to increase the trust of the public in local government by ensuring that residents have timely access to information and ample opportunity to provide input on crucial issues. 
 
-# About this Website
+# About this website
 
 This website is hosted on [GitHub Pages](https://pages.github.com).
 
